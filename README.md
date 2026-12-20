@@ -7,6 +7,9 @@ Game simulasi 3D tentang hidup dengan Work and Holiday Visa (subclass 462) di Au
 - 12 kota dan daerah regional, 17 pekerjaan, 4 karakter
 - 7 simulator praktik: White Card, RSA, First Aid, forklift, barista, Food Handler, Traffic Control
 - 68 soal latihan dengan pembahasan, bisa dipakai tanpa memulai karier
+- Cerita empat bab dengan quest, keputusan, dan enam ending
+- NPC dengan jadwal harian, relasi, dan ingatan: Mia, Alex, Jack, Sofia, serta staf di tiap kota
+- Enam jenis gedung yang bisa dimasuki: hostel, share house, kafe, supermarket, agensi kerja, bank
 - Berjalan di browser laptop dan HP, tanpa instalasi
 
 ## Menjalankan
@@ -28,6 +31,11 @@ Buka <http://localhost:8000>. Three.js dan font dimuat dari CDN, jadi perlu inte
 | `game.js` | Status, ekonomi mingguan, panel, minigame kerja, road trip |
 | `sims.js` | Simulator White Card, First Aid, dan forklift |
 | `world.js` | Mesin 3D: kota, peta, karakter, hewan, kamera |
+| `life.js` | Jam harian, masuk gedung, dialog, aktivitas, jurnal |
+| `story.js` | Bab, quest, adegan, ending, migrasi save |
+| `npc.js` | Karakter, jadwal, relasi, navigasi |
+| `interiors.js` | Templat ruang 3D |
+| `interactions.js` | Prompt interaksi dan peristiwa |
 | `*.gltf.json`, `*.png` | Model dan tekstur |
 | `docs/` | Game design document (PDF) |
 | `tools/` | Skrip untuk merakit ulang aset 3D dan peta |
@@ -35,6 +43,8 @@ Buka <http://localhost:8000>. Three.js dan font dimuat dari CDN, jadi perlu inte
 ## Mengubah isi
 
 Hampir semua perubahan cukup di `data.js`. Untuk menambah soal, tulis pertanyaan, tiga jawaban dengan yang benar di urutan pertama, lalu pembahasannya. Game mengacak urutannya sendiri.
+
+Panduan menambah karakter, quest, dan interior ada di [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 ## Deploy
 
