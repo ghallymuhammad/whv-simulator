@@ -58,7 +58,7 @@ Diuji otomatis di Chrome headless dengan render software, ukuran 1280×760 dan 3
 | Janji ditepati, janji dilanggar, konflik, berbaikan | Lulus |
 | Tidur 7 hari sampai tagihan mingguan | Lulus |
 | Mobil, 5.000 langkah acak | 0 tembus gedung. Kamera menyentuh gedung pada 3 langkah |
-| Karier 52 minggu dengan empat karakter utama | Empat bab, 16 quest utama, sampai ending |
+| Karier 52 minggu dengan empat karakter utama | Empat bab dan 15 dari 16 quest utama selesai, sampai ending |
 | Enam ending dengan tujuh status buatan | Sesuai harapan |
 | Save v1 minggu 18 | Uang, rumah, dan hari kerja utuh. Masuk Bab 3 |
 | Memori, 16 kali masuk gedung | Geometri tetap 82, tekstur 72 sampai 79 |
