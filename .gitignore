@@ -1,4 +1,4 @@
-node_modules/
+node_modules
 tools/package-lock.json
 tools/assets-src/
 .DS_Store
